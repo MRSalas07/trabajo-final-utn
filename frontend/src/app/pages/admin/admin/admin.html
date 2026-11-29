@@ -1,6 +1,6 @@
 <h1>Administración</h1>
 <div class="pestanas" role="tablist">
-    <button type="button" role="tab" [class.activa]="vista() === 'datos'" (click)="vista.set('datos')">Gestión de datos (ABM)</button>
+    <button type="button" role="tab" [class.activa]="vista() === 'datos'" (click)="vista.set('datos')">Gestión de datos</button>
     <button type="button" role="tab" [class.activa]="vista() === 'sync'" (click)="vista.set('sync')">Integración de datos</button>
 </div>
 @if (vista() === 'datos') {
