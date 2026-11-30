@@ -1,6 +1,6 @@
 # Listado de Módulos Funcionales
 
-El desarrollo del MVP de **Motorsport Analytics** se estructurará mediante los siguientes módulos funcionales, ordenados según su prioridad de implementación.
+El desarrollo del MVP de **Motorsport Analytics** se estructura mediante los siguientes módulos funcionales, ordenados según su prioridad de implementación.
 
 ### 1. Módulo de Gestión de Usuarios (Prioridad: Alta)
 *   **Descripción:** Se encarga de la seguridad y personalización de la experiencia. Permite el registro, autenticación y autorización de usuarios.
@@ -20,7 +20,7 @@ El desarrollo del MVP de **Motorsport Analytics** se estructurará mediante los 
 
 ### 5. Módulo Estadístico y Visual (Prioridad: Baja - Etapa final del MVP)
 *   **Descripción:** Agrega el valor analítico diferencial del proyecto.
-*   **Responsabilidades:** Procesar los resultados almacenados en el módulo Core para generar estructuras de datos agregadas. Alimentará los gráficos del frontend proporcionando información sobre: evolución de posiciones en el campeonato, tendencias de rendimiento por equipo/marca y comparativas históricas.
+*   **Responsabilidades:** Procesar los resultados almacenados en el módulo Core para generar estructuras de datos agregadas. Alimenta los gráficos del frontend proporcionando información sobre: evolución de posiciones en el campeonato, tendencias de rendimiento por equipo/marca y comparativas históricas.
 
 ### 6. Módulo de Telemetría en Vivo (Funcionalidad plus; prioridad baja)
 *   **Descripción:** Extensión opcional del MVP para enriquecer la experiencia de seguimiento de Fórmula 1.

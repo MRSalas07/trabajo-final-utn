@@ -16,8 +16,8 @@ Todo lo que se entrega está referenciado desde esta tabla.
 |---|---|
 | **Sistema desplegado (frontend)** | <https://motorsport-analytics.vercel.app/> |
 | **API desplegada (backend)** | <https://motorsport-analytics-api.onrender.com/api> · estado: [`/api/salud`](https://motorsport-analytics-api.onrender.com/api/salud) |
-| **Informe Final (PDF)** | [`docs/Informe_Final_Grupo190.pdf`](docs/Informe_Final_Grupo190.pdf) |
-| **Video de presentación final** | **COMPLETAR:** enlace al video |
+| **Informe Final (PDF)** | [`docs/Informe_Final_Grupo190-UTN.pdf`](docs/Informe_Final_Grupo190-UTN.pdf) |
+| **Video de presentación final** | <https://drive.google.com/file/d/1tPn13vWpxUG-nDRs_JmkSSwdfBjh0IYl/view?usp=drive_link> |
 | **Repositorio** | <https://github.com/MRSalas07/trabajo-final-utn> |
 | **Integrantes** | [Integrantes del grupo](#integrantes-del-grupo) |
 | **Tecnologías** | [Stack tecnológico](#stack-tecnológico) |
@@ -360,11 +360,11 @@ Los tests del backend cubren las funciones puras (motor estadístico, foto de la
 | Backend | **Render** (servicio web con Docker, directorio raíz `backend`, health check `/api/salud`) | [`backend/Dockerfile`](backend/Dockerfile) y [`backend/.dockerignore`](backend/.dockerignore). |
 | Frontend | **Vercel** (directorio raíz `frontend`, build `npm run build`, salida `dist/motorsport-frontend/browser`) | [`frontend/vercel.json`](frontend/vercel.json): comando de build, carpeta de salida y *rewrite* de todas las rutas a `index.html` (la SPA usa rutas del navegador). |
 
-Las variables de entorno del backend se cargan en el panel de Render (los nombres y su uso están en la tabla de [Backend](#2-backend)). Las que **hay que** definir: `SPRING_DATASOURCE_URL` (URL JDBC de Neon con `sslmode=require`), `DB_USERNAME`, `DB_PASSWORD`, `JWT_SECRET`, `ADMIN_EMAILS` y `CORS_ALLOWED_ORIGINS`, que debe ser **exactamente** la URL del frontend en Vercel (sin barra final). El frontend no usa variables de entorno: la URL del backend está en `frontend/src/environments/environment.ts`.
+Las variables de entorno del backend se cargan en el panel de Render (los nombres y su uso están en la tabla de [Backend](#2-backend)). Las que **hay que** definir: `SPRING_DATASOURCE_URL` (URL JDBC de Neon con `sslmode=require`), `DB_USERNAME`, `DB_PASSWORD`, `JWT_SECRET`, `ADMIN_EMAILS` y `CORS_ALLOWED_ORIGINS`, que debe ser **exactamente** la URL del frontend en Vercel (sin barra final). Opcional: `TELEMETRIA_HABILITADA=true` para activar el módulo de telemetría F1 (apagado por defecto). El frontend no usa variables de entorno: la URL del backend está en `frontend/src/environments/environment.ts`.
 
 Para actualizar el sistema publicado alcanza con hacer *push* a la rama configurada en cada servicio; Render y Vercel vuelven a compilar solos.
 
-Nota: en el plan gratuito de Render el backend se duerme tras un rato sin tráfico, así que la primera consulta puede tardar cerca de un minuto en responder.
+Nota: en el plan gratuito de Render el backend se duerme tras un rato sin tráfico, así que la primera consulta puede tardar uno o dos minutos en responder.
 
 ## Estructura del repositorio
 
@@ -380,7 +380,7 @@ docs/
 	arquitectura.md
 	diagramaUML.md
 	modulos.md
-	Informe_Final_Grupo190.pdf informe final del trabajo
+	Informe_Final_Grupo190-UTN.pdf informe final del trabajo
 backend/
 	build.gradle
 	Dockerfile                 imagen del backend para Render
