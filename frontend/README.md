@@ -15,8 +15,8 @@ Necesita el backend levantado. La dirección de la API se configura por entorno:
 
 | Archivo | Cuándo se usa | `apiUrl` |
 |---|---|---|
-| `src/environments/environment.development.ts` | `npm start` (`ng serve`) | `http://localhost:8080/api` |
-| `src/environments/environment.ts` | `npm run build` (producción) | Cambiarla por la URL del backend desplegado antes de publicar. |
+| `src/environments/environment.development.ts` | `npm start` (`ng serve`) | Hoy apunta al backend publicado en Render. Para trabajar contra el backend local, cambiarla a `http://localhost:8080/api`. |
+| `src/environments/environment.ts` | `npm run build` (producción) | Apunta al backend publicado en Render (`https://motorsport-analytics-api.onrender.com/api`). |
 
 ## Estructura
 
