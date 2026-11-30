@@ -13,7 +13,7 @@ Motor: PostgreSQL. El backend no crea tablas: las **valida** al iniciar (`ddl-au
 | `migraciones/002_campeon_temporada.sql` | Solo para bases creadas antes del 22/11/2026 (agrega `temporada.id_piloto_campeon`). Una base nueva no la necesita. Si tu base es anterior, ejecutala o el backend no arranca. También sirve si la base pasó por `ddl-auto=update`: no duplica la clave foránea. |
 | `migraciones/003_marca_participacion.sql` | Solo para bases creadas antes del 23/11/2026 (agrega `equipo_x_piloto.marca`). Una base nueva no la necesita. Si tu base es anterior, ejecutala o el backend no arranca. |
 | `respaldos/exportar_temporada.sql` | Exporta una temporada a JSON (respaldo de F1/WRC y formato de carga de TC). |
-| `respaldos/*.json` | Temporadas exportadas, listas para importar desde `/admin`. |
+| `respaldos/*.json` | Temporadas exportadas, listas para importar desde `/admin`: `f1_2024`, `f1_2025`, `wrc_2024`, `wrc_2025`, `wrc_2026` y `tc_2025`. |
 
 ## Cómo se cargan los datos de cada categoría
 

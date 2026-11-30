@@ -424,6 +424,10 @@ Las ramas de trabajo son cortas: se crean desde `develop` actualizado, se integr
 - **Plan gratuito:** el backend en Render se duerme sin tráfico (primera respuesta lenta) y Neon tiene límites de almacenamiento y de horas de cómputo.
 - **Datos:** los respaldos JSON no traen el campeón oficial (`idExternoCampeon`), así que el palmarés usa el campeonato calculado; falta el respaldo de F1 2026 y las marcas de TC 2025.
 - **Fuentes externas:** la API de WRC no es oficial y puede dejar de responder (los respaldos JSON permiten reconstruir la base). El modo en vivo de la telemetría requiere la suscripción paga de OpenF1.
+- **Telemetría en vivo:** no se verificó con datos en vivo, porque requiere la suscripción paga de OpenF1; se actualiza cada 5 segundos por el cupo de la fuente. La repetición de sesiones terminadas sí se verificó contra la API real.
+- **Datos de TC:** se cargan a mano por JSON, a partir de páginas públicas de la ACTC; para un uso más allá de lo académico conviene revisar sus términos de uso.
+- **Modelo:** los resultados de sesión se guardan por piloto individual, no por equipo o auto compartido (una categoría de resistencia no tendría dónde registrar el resultado conjunto). Los resultados por tripulación existen solo para etapas de rally.
+- **Frontend:** mantiene listas y colores fijos por categoría: una categoría nueva se incorpora al backend sin cambios, pero para verla bien en el calendario y los selectores hay que actualizar esas listas.
 - **Pruebas:** los tests del backend corren sobre H2, así que las reglas propias de PostgreSQL se verifican a mano. Los del frontend cubren la lógica (seguridad, formatos, telemetría y seguimiento de sincronizaciones), no todas las pantallas.
 
 ## Historial de entregas
