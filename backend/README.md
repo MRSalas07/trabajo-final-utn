@@ -54,7 +54,7 @@ src/test/          tests que espejan la estructura de main/
 Dockerfile         imagen para Render (compila con JDK 21 y ejecuta con JRE)
 ```
 
-## Endopoint disponibles
+## Endpoints disponibles
 
 La documentación interactiva queda disponible en `/swagger-ui.html` con el backend levantado. Las consultas aceptan `?zona=<zona IANA>` para devolver los horarios convertidos.
 
@@ -120,7 +120,7 @@ Todo se calcula con los resultados cargados en la base.
 | GET | `/api/admin/fuentes` | Fuentes automáticas disponibles por categoría. |
 | POST | `/api/admin/sincronizaciones` | Inicia la sincronización de una temporada desde su API (en segundo plano). |
 | GET | `/api/admin/sincronizaciones`, `/api/admin/sincronizaciones/{id}` | Historial y estado de las sincronizaciones. |
-| POST | `/api/admin/importaciones` | Importa una temporada en JSON (formato en [`database/README.md`](database/README.md)). |
+| POST | `/api/admin/importaciones` | Importa una temporada en JSON (formato en [`database/README.md`](../database/README.md)). |
 
 ABM: cada recurso tiene `GET /api/admin/{recurso}` (con los filtros de la tabla), `POST`, `PUT /{id}` y `DELETE /{id}` (baja lógica).
 
